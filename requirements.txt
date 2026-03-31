@@ -1,0 +1,8 @@
+streamlit
+faiss-cpu
+sentence-transformers
+groq
+numpy
+pickle5
+torch
+transformers
